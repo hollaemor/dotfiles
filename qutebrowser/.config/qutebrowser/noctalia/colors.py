@@ -11,52 +11,52 @@
 # - Outline colors for borders and separators
 
 # Base Surface Colors
-surface = "#1e1e2e"
-surface_dim = "#161622"
-surface_bright = "#4b4c68"
-surface_container = "#313244"
-surface_container_low = "#272839"
-surface_container_lowest = "#212232"
-surface_container_high = "#3a3b50"
-surface_container_highest = "#42435c"
-surface_variant = "#313244"
+surface = "#131313"
+surface_dim = "#131313"
+surface_bright = "#393939"
+surface_container = "#1f1f1f"
+surface_container_low = "#1b1b1b"
+surface_container_lowest = "#0e0e0e"
+surface_container_high = "#2a2a2a"
+surface_container_highest = "#353535"
+surface_variant = "#474747"
 
 # Foreground Colors
-on_surface = "#cdd6f4"
-on_surface_variant = "#a3b4eb"
+on_surface = "#e2e2e2"
+on_surface_variant = "#c6c6c6"
 
 # Primary Colors
-primary = "#cba6f7"
-on_primary = "#11111b"
-primary_container = "#6d10da"
-on_primary_container = "#e4d0fb"
+primary = "#ffb870"
+on_primary = "#4a2800"
+primary_container = "#693c00"
+on_primary_container = "#ffdcbe"
 
 # Secondary Colors
-secondary = "#fab387"
-on_secondary = "#11111b"
-secondary_container = "#c75107"
-on_secondary_container = "#0b0200"
+secondary = "#e1c1a4"
+on_secondary = "#402c18"
+secondary_container = "#59422c"
+on_secondary_container = "#ffdcbe"
 
 # Tertiary Colors
-tertiary = "#94e2d5"
-on_tertiary = "#11111b"
-tertiary_container = "#23a08b"
-on_tertiary_container = "#142d29"
+tertiary = "#c0cc9a"
+on_tertiary = "#2b3410"
+tertiary_container = "#414b24"
+on_tertiary_container = "#dce8b4"
 
 # Error Colors
-error = "#f38ba8"
-on_error = "#11111b"
-error_container = "#bb1040"
-on_error_container = "#fad1dc"
+error = "#ffb4ab"
+on_error = "#690005"
+error_container = "#93000a"
+on_error_container = "#ffdad6"
 
 # Outline Colors
-outline = "#646883"
-outline_variant = "#4c4f69"
+outline = "#919191"
+outline_variant = "#474747"
 
 # Special Colors
-inverse_surface = "#e3e3e8"
-inverse_on_surface = "#242428"
-inverse_primary = "#6022aa"
+inverse_surface = "#e2e2e2"
+inverse_on_surface = "#303030"
+inverse_primary = "#8b5000"
 
 # Utility function to convert a #rrggbb hex color to an rgba() string with transparency.
 def hex_to_rgba(hex_color, alpha):
